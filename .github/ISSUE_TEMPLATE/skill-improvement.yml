@@ -1,0 +1,30 @@
+name: Skill improvement
+description: Suggest a change to an existing skill.
+title: "Improve skill: "
+labels:
+  - skill-improvement
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name
+      placeholder: assumptions
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is not working?
+      description: Describe the behavior, ambiguity, or missing instruction.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or example
+      description: Paste a safe, non-private example if available.
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed change
+      description: What should the skill do differently?

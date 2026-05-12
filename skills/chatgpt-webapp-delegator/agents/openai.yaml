@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChatGPT WebApp Delegator"
+  short_description: "Offload heavyweight work to ChatGPT WebApp"
+  default_prompt: "Use $chatgpt-webapp-delegator to delegate this research or synthesis task to ChatGPT WebApp and iterate on the answer."

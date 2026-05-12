@@ -1,0 +1,18 @@
+version: 1
+repository: sashakucharczyk/codex-skills
+skills:
+  - name: assumptions
+    path: skills/assumptions
+    status: active
+    summary: Surface and manage load-bearing assumptions before substantive analysis.
+    use_when: Hidden assumptions could materially change a recommendation, synthesis, prioritization, or interpretation.
+  - name: ambiguity-preflight
+    path: skills/ambiguity-preflight
+    status: active
+    summary: Detect and handle material ambiguity before analysis or generation starts.
+    use_when: Terms, scope, actors, acceptance criteria, or output intent could support multiple material interpretations.
+  - name: chatgpt-webapp-delegator
+    path: skills/chatgpt-webapp-delegator
+    status: active
+    summary: Delegate heavyweight reasoning, research, or synthesis to ChatGPT WebApp through Chrome.
+    use_when: ChatGPT WebApp modes such as Deep Research, Agent, or a strongest-available reasoning model could materially improve the answer.

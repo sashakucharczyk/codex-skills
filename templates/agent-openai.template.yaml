@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Display Name"
+  short_description: "Short user-facing description"
+  default_prompt: "Use $skill-name to handle this task."

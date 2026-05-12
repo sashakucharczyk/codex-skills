@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ambiguity Preflight"
+  short_description: "Catch material ambiguities before analysis"
+  default_prompt: "Use $ambiguity-preflight to review these inputs before analysis and flag any material ambiguity."

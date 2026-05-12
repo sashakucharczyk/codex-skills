@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local editor state
+.idea/
+.vscode/
+
+# Local automation/output scratch
+tmp/
+tmp-install/
+dist/
+*.log

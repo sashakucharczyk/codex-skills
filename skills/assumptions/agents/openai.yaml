@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assumptions"
+  short_description: "Surface load-bearing assumptions clearly"
+  default_prompt: "Use $assumptions to analyze this problem and make the load-bearing assumptions explicit."

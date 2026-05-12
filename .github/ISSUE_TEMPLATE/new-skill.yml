@@ -1,0 +1,35 @@
+name: New skill proposal
+description: Propose a reusable Codex skill for the library.
+title: "New skill: "
+labels:
+  - skill-proposal
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow or problem
+      description: What recurring task, failure mode, or judgment problem should this skill handle?
+    validations:
+      required: true
+  - type: textarea
+    id: trigger
+    attributes:
+      label: Trigger
+      description: When should Codex use this skill?
+    validations:
+      required: true
+  - type: textarea
+    id: nontrigger
+    attributes:
+      label: Non-trigger cases
+      description: When should Codex avoid using this skill?
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety or approval boundaries
+      description: Note any external actions, private data, or irreversible steps that need explicit approval.
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example prompts
+      description: Add a few user prompts that should trigger this skill.
